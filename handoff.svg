@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 320" role="img" aria-labelledby="title desc">
+  <title id="title">A revision restarts review</title>
+  <desc id="desc">The planner revises an approved draft. Running revision one is blocked. Revision two proceeds only after a fresh check and human approval, followed by simulation and verification.</desc>
+  <rect width="940" height="320" rx="18" fill="#050810"/>
+  <g font-family="monospace" font-size="15" fill="#62efd0" letter-spacing="2">
+    <text x="36" y="44">FOUNDATION OPERATIONS   /   AGENT ORCHESTRATION LAB</text>
+    <text x="36" y="118" fill="#e7b889">R1</text>
+    <text x="36" y="232">R2</text>
+  </g>
+  <g stroke-width="2.5" fill="none">
+    <path stroke="#e7b889" d="M113 112H689 M680 104l9 8-9 8"/>
+    <path stroke="#62efd0" d="M430 119V157Q430 175 410 175H130Q113 175 113 192V216 M105 207l8 9 8-9 M113 226H815 M804 218l9 8-9 8"/>
+  </g>
+  <g fill="#050810" stroke-width="4">
+    <g stroke="#e7b889"><circle cx="113" cy="112" r="8"/><circle cx="268" cy="112" r="8"/><circle cx="430" cy="112" r="8"/></g>
+    <g stroke="#62efd0"><circle cx="113" cy="226" r="8"/><circle cx="268" cy="226" r="8"/><circle cx="430" cy="226" r="8"/><circle cx="610" cy="226" r="8"/><circle cx="824" cy="226" r="8" fill="#62efd0"/></g>
+  </g>
+  <g font-family="sans-serif" font-size="20" text-anchor="middle" fill="#faf8f2">
+    <text x="113" y="88">Draft</text><text x="268" y="88">Check</text><text x="430" y="88">Approve</text>
+    <text x="804" y="119" fill="#e7b889">Old draft blocked</text>
+    <text x="605" y="181" fill="#62efd0">Revision clears approval</text>
+    <text x="113" y="266">New draft</text><text x="268" y="266">Recheck</text><text x="430" y="266">Approve again</text>
+    <text x="610" y="266">Simulate</text><text x="824" y="266">Verify</text>
+  </g>
+</svg>
