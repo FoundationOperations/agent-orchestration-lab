@@ -1,0 +1,5 @@
+{"seq":1,"rev":1,"role":"planner","action":"propose"}
+{"seq":2,"rev":1,"role":"reviewer","action":"check"}
+{"seq":3,"rev":1,"role":"human","action":"approve"}
+{"seq":4,"rev":2,"role":"planner","action":"propose"}
+{"seq":5,"rev":1,"role":"worker","action":"simulate"}
